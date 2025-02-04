@@ -1,0 +1,320 @@
+/* ------------------------------------- */
+/* ------------- Layout --------------- */
+.generic {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.generic .title{
+  color: firebrick;
+  font-size: 1.2rem;  
+  font-weight: bold;
+  text-align: left;
+  letter-spacing: 2px; 
+  margin: 5px 0; 
+  font-style: italic;
+  padding: 5px;
+  box-shadow: 2px 2px 8px darkred;
+  border-radius: 4px;
+}
+.generic .menu{
+  margin-left: -40px; 
+}
+.generic .menu ul li {
+  text-decoration: none;
+  list-style: none;
+  display: inline;
+  padding-left: 6px;
+  
+}
+.generic .menu ul li button{
+letter-spacing: 2px; 
+}
+.generic .menu ul {
+  margin-top: 0px;
+}
+.labelTitle{
+  font-size: 1rem;
+  color: rgb(216, 6, 6);
+  font-weight: bolder;
+}
+
+
+
+/* ------------------------------------- */
+/* --------- filters Layout ------------ */
+.filters{
+  display: none;
+}
+.filters.show {
+  display: block;
+}
+.filters.hide {
+  display: none; 
+}
+.filtersContent {
+  display: grid;
+  grid-template-columns: 20% 20% 20% 20% 18%; 
+  gap: 6px; 
+  font-size: 10px;
+  border-radius: 4px;
+  margin-top: 10px;
+  padding: 5px;
+  background-color: #f4f4f4;
+}   
+.filtersContent .gridFilter1, .gridFilter2, .gridFilter3, .gridFilter4, .gridFilter5 {
+  color: red;
+}
+.gridFilter5{
+  display: flex;
+  flex-direction: column;
+  align-items:center;
+  justify-content:space-around;
+
+}
+.filterLabelInput{
+  display: flex;
+  flex-direction: column; 
+}
+#timeInput{
+  width: 80px;
+}
+#dateInput{
+  width: 120px;
+}
+#genericWidthInput{
+  width: 140px;
+}
+#pro{
+  letter-spacing: 3px;
+  align-self: center;
+  width: 50%;
+}
+
+
+/* ------------------------------------- */
+/* -------------- Table ---------------- */
+.contentDisplay {
+  width: 100%;
+  margin: 0;
+  overflow-x: auto; /* Adiciona scroll horizontal se necessário */
+}
+
+.contentDisplay .table-container {
+  max-height: 440px; 
+  overflow-y: auto; /* Adiciona scroll vertical */
+  border: 1px solid #ddd; /* Para manter a borda da tabela */
+}
+
+.contentDisplay .fixed-table {
+  font-size: 10px;
+  width: 100%;
+  table-layout: fixed; 
+  border-collapse: collapse; 
+}
+
+.contentDisplay .fixed-table thead {
+  position: sticky;
+  top: 0;
+  background-color: #dfdada;
+  z-index: 2;
+}
+
+.contentDisplay .fixed-table th, .contentDisplay .fixed-table td {
+  padding: 2px;
+  text-align: left;
+  border: 1px solid #ddd;
+  word-wrap: break-word;
+}
+
+.contentDisplay .fixed-table th {
+  background-color: #f2f2f2;
+}
+
+.contentDisplay .fixed-table tbody {
+  display: block;
+  overflow-y: auto;
+  max-height: 480px; 
+}
+
+.contentDisplay .fixed-table tr {
+  display: table;
+  width: 100%;
+  table-layout: fixed;
+}
+
+.contentDisplay .fixed-table thead tr {
+  display: table;
+  width: 100%;
+  table-layout: fixed;
+}
+
+.contentDisplay .fixed-table tbody .tablebt{
+  text-align: center;
+}
+
+.contentDisplay .fixed-table th:nth-child(1), .contentDisplay .fixed-table td:nth-child(1) {
+  width: 20px;
+}
+.contentDisplay .fixed-table th:nth-child(15), .contentDisplay .fixed-table td:nth-child(15) {
+  width: 30px;
+}
+/* ------------------------------------- */
+/* ------------- Buttons --------------- */
+
+.bt{
+  background-color: orangered;
+  border-radius: 7px;
+  color: white;
+  box-shadow: 4px 4px 4px darkred;
+  padding: 4px;
+}
+
+.btEdit{
+  background-color: white;
+  border-style: none;
+  color:orangered;
+  font-weight: bolder;
+  letter-spacing: 5px; 
+}
+
+.btDelete{
+  background-color: white;
+  border-style: none;
+  color:red;
+  letter-spacing: 1px; 
+  font-weight: bolder;
+}
+.generic hr {
+  color: red;
+  margin: 0px;
+}
+.tablecabecalho {
+  width: 100%;
+  color: darkred;
+  font-size: 12px;
+  border-collapse: collapse;
+}
+.tablecabecalho th {
+  width: 16.66%;
+  border: 1px solid #ddd;
+  text-align: left;
+  padding: 4px;
+  background-color: #f4f4f4;
+}
+.tablehp{
+  color: darkred;
+  font-size: 12px;
+  border-collapse: collapse;
+  width: 100%;
+}
+.barra{
+  width: 100%;
+  display: block;
+  height: 400px;
+  overflow-y: auto;
+}
+.tablehp td {
+  width: 16.66%;
+  word-wrap: break-word;
+  overflow: hidden;
+  border: 1px solid #ddd;
+}
+
+.tbbotao {
+  text-align: center;
+}
+
+.contentDisplayEdit {
+  display: block;
+  height: 400px;
+  padding: 4px;
+  text-align: center;
+}
+
+.contentDisplayEdit label {
+  background-color: #f4f4f4;
+  padding: 2px;
+  margin-bottom: 6px;
+}
+
+.contentDisplayEdit input {
+  padding: 2px;
+  margin-right: 16px;
+}
+
+#idInput {
+  background-color: rgb(158, 91, 15);
+  color: white;
+}
+
+.rodapeEdit {
+  text-align: center;
+}
+
+.mensagem {
+  display: block;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: darkgoldenrod;
+  color:  rgb(231, 200, 123);
+  font-weight: bold;
+  width: 600px;
+  border-radius: 3px;
+  padding: 50px;
+  height: 200px;
+  box-shadow: 4px 4px 4px darkred;
+}
+
+.btnConf {
+  margin-top: 60px;
+}
+
+.custom-icon {
+  width: 100px;
+  height: 100px;
+  color:  rgb(231, 200, 123);
+
+}
+
+.salvar{
+  display: flex;
+  align-items: baseline;
+}
+.editar{
+  display: flex;
+  align-items: baseline;
+}
+.cor1{
+  color:white;
+  background-color: darkgoldenrod;
+}
+.cor2{
+  color:white;
+  background-color: rgb(184, 11, 11);
+}
+.alertFalse{
+  display: none;
+}
+.alerTrue{
+  display: block;
+  background-color: darkorange;
+  color:white;
+  font-weight: bold;
+}
+.bt_all{
+  background-color: orangered;
+  border-radius: 7px;
+  color: white;
+  box-shadow: 4px 4px 4px darkred;
+  padding: 4px;
+}
+.divcad{
+  min-height: 500px;
+}
+
+#ref{
+  color: white;
+  font-size: 12px;
+  padding: 4px;
+}
+
